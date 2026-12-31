@@ -9,11 +9,11 @@ int main() {
 	keypad(stdscr, TRUE);
 	curs_set(0);
 	
-	const char *words[] = { "                        HI", 
+	const char *word[] = { "                        HI", 
 				"U CAN USE THIS PROGRAM TO GENERATE YOUR UNIQUE PASSWORD", 
 				"           PLEASE PRESS 'S' TO START"};
 	for (int y = 0; y < 3; y++){ 
-		mvprintw(LINES / 2 + y, COLS / 2 - 24, "%s", words[y]);
+		mvprintw(LINES / 2 + y, COLS / 2 - 24, "%s", word[y]);
 	}
 	refresh();
 	
